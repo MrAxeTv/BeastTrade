@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: BeastTrade
+  structure:
+    - type: space
+      key: beasttrade
+      title: BeastTrade
+      path: beasttrade
+      default: true
+      content:
+        directory: ./docs/gitbook
+        language: en
